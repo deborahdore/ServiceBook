@@ -129,4 +129,4 @@ Maintenance schedules depend on market, engine, model year and usage. ServiceBoo
 
 ## License
 
-[MIT](LICENSE)
+All rights reserved. No use is permitted, commercial or non-commercial. See [LICENSE](LICENSE).
